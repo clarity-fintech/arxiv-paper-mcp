@@ -1,0 +1,168 @@
+// Moniversive Invariant Static (MIS) — deep root
+// Creator: Chandler William Ferguson
+// Letter-hash + EMBED gates 3..=6 · settlement clrty-1 / chain 1202
+// Compile: bin/misc <file>.mis --check --compact-letters
+// Title: Arxiv Paper MCP · PreprintFetch
+
+module ArxivPaperMcpPreprintFetch {
+
+  invariant letter_hash_bound: letter_hash_root != @0;
+  invariant deep_root_moniversive: deep_root == moniversive;
+  invariant settlement_chain: chain_id == 1202;
+  invariant settlement_network_clrty1: settlement_network == clrty_1;
+  invariant kernel_is_misc: compiler_kernel == misc;
+  invariant pack_preprint_fetch_bound: pack_bound == true;
+  invariant catalog_backlink: mis_catalog_bound == true;
+
+  invariant preprint_fetch_001: preprint_fetch_001_bound == true;
+  invariant preprint_fetch_002: preprint_fetch_002_bound == true;
+  invariant preprint_fetch_003: preprint_fetch_003_bound == true;
+  invariant preprint_fetch_004: preprint_fetch_004_bound == true;
+  invariant preprint_fetch_005: preprint_fetch_005_bound == true;
+  invariant preprint_fetch_006: preprint_fetch_006_bound == true;
+  invariant preprint_fetch_007: preprint_fetch_007_bound == true;
+  invariant preprint_fetch_008: preprint_fetch_008_bound == true;
+  invariant preprint_fetch_009: preprint_fetch_009_bound == true;
+  invariant preprint_fetch_010: preprint_fetch_010_bound == true;
+  invariant preprint_fetch_011: preprint_fetch_011_bound == true;
+  invariant preprint_fetch_012: preprint_fetch_012_bound == true;
+  invariant preprint_fetch_013: preprint_fetch_013_bound == true;
+  invariant preprint_fetch_014: preprint_fetch_014_bound == true;
+  invariant preprint_fetch_015: preprint_fetch_015_bound == true;
+  invariant preprint_fetch_016: preprint_fetch_016_bound == true;
+  invariant preprint_fetch_017: preprint_fetch_017_bound == true;
+  invariant preprint_fetch_018: preprint_fetch_018_bound == true;
+  invariant preprint_fetch_019: preprint_fetch_019_bound == true;
+  invariant preprint_fetch_020: preprint_fetch_020_bound == true;
+
+  outcome assert_pack(payload: Bytes) {
+    require payload != @0;
+    constraint pack_bound == true;
+  }
+
+  outcome settle_clrty1(intent: Bytes) {
+    require intent != @0;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_001(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_001_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_002(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_002_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_003(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_003_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_004(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_004_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_005(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_005_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_006(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_006_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_007(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_007_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_008(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_008_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_009(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_009_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_010(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_010_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_011(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_011_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_012(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_012_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_013(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_013_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_014(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_014_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_015(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_015_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_016(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_016_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_017(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_017_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_018(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_018_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_019(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_019_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_preprint_fetch_020(payload: Bytes) {
+    require payload != @0;
+    constraint preprint_fetch_020_bound == true;
+    constraint chain_id == 1202;
+  }
+
+}

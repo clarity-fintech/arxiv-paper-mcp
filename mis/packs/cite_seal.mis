@@ -1,0 +1,168 @@
+// Moniversive Invariant Static (MIS) — deep root
+// Creator: Chandler William Ferguson
+// Letter-hash + EMBED gates 3..=6 · settlement clrty-1 / chain 1202
+// Compile: bin/misc <file>.mis --check --compact-letters
+// Title: Arxiv Paper MCP · CiteSeal
+
+module ArxivPaperMcpCiteSeal {
+
+  invariant letter_hash_bound: letter_hash_root != @0;
+  invariant deep_root_moniversive: deep_root == moniversive;
+  invariant settlement_chain: chain_id == 1202;
+  invariant settlement_network_clrty1: settlement_network == clrty_1;
+  invariant kernel_is_misc: compiler_kernel == misc;
+  invariant pack_cite_seal_bound: pack_bound == true;
+  invariant catalog_backlink: mis_catalog_bound == true;
+
+  invariant cite_seal_041: cite_seal_041_bound == true;
+  invariant cite_seal_042: cite_seal_042_bound == true;
+  invariant cite_seal_043: cite_seal_043_bound == true;
+  invariant cite_seal_044: cite_seal_044_bound == true;
+  invariant cite_seal_045: cite_seal_045_bound == true;
+  invariant cite_seal_046: cite_seal_046_bound == true;
+  invariant cite_seal_047: cite_seal_047_bound == true;
+  invariant cite_seal_048: cite_seal_048_bound == true;
+  invariant cite_seal_049: cite_seal_049_bound == true;
+  invariant cite_seal_050: cite_seal_050_bound == true;
+  invariant cite_seal_051: cite_seal_051_bound == true;
+  invariant cite_seal_052: cite_seal_052_bound == true;
+  invariant cite_seal_053: cite_seal_053_bound == true;
+  invariant cite_seal_054: cite_seal_054_bound == true;
+  invariant cite_seal_055: cite_seal_055_bound == true;
+  invariant cite_seal_056: cite_seal_056_bound == true;
+  invariant cite_seal_057: cite_seal_057_bound == true;
+  invariant cite_seal_058: cite_seal_058_bound == true;
+  invariant cite_seal_059: cite_seal_059_bound == true;
+  invariant cite_seal_060: cite_seal_060_bound == true;
+
+  outcome assert_pack(payload: Bytes) {
+    require payload != @0;
+    constraint pack_bound == true;
+  }
+
+  outcome settle_clrty1(intent: Bytes) {
+    require intent != @0;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_041(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_041_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_042(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_042_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_043(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_043_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_044(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_044_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_045(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_045_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_046(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_046_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_047(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_047_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_048(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_048_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_049(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_049_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_050(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_050_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_051(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_051_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_052(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_052_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_053(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_053_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_054(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_054_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_055(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_055_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_056(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_056_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_057(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_057_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_058(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_058_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_059(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_059_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_cite_seal_060(payload: Bytes) {
+    require payload != @0;
+    constraint cite_seal_060_bound == true;
+    constraint chain_id == 1202;
+  }
+
+}

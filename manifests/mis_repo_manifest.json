@@ -1,0 +1,240 @@
+{
+  "schema": "clrty.mis_repo/v1",
+  "creator": "Chandler William Ferguson",
+  "org": "clarity-fintech",
+  "repo": "arxiv-paper-mcp",
+  "title": "Arxiv Paper MCP",
+  "domain": "arxiv_paper_mcp",
+  "deep_root": {
+    "language": "moniversive",
+    "dialect": "mis-ml",
+    "extension": ".mis",
+    "language_root": "CLRTY_SUBSTRATE/boot/moniversive_language_root.json",
+    "settlement_network": "clrty-1",
+    "settlement_chain_id": 1202,
+    "letter_hash": "sha256-rolling-typed-letter/v1",
+    "compiler": "bin/misc"
+  },
+  "kernel": "mis/kernel/ArxivPaperMcpKernel.mis",
+  "backlink_index": "mis/backlinks/MisBacklinkIndex.mis",
+  "packs": [
+    {
+      "name": "PreprintFetch",
+      "slug": "preprint_fetch",
+      "band": "1..=20",
+      "module": "mis/packs/preprint_fetch.mis",
+      "ids": [
+        "preprint_fetch_001",
+        "preprint_fetch_002",
+        "preprint_fetch_003",
+        "preprint_fetch_004",
+        "preprint_fetch_005",
+        "preprint_fetch_006",
+        "preprint_fetch_007",
+        "preprint_fetch_008",
+        "preprint_fetch_009",
+        "preprint_fetch_010",
+        "preprint_fetch_011",
+        "preprint_fetch_012",
+        "preprint_fetch_013",
+        "preprint_fetch_014",
+        "preprint_fetch_015",
+        "preprint_fetch_016",
+        "preprint_fetch_017",
+        "preprint_fetch_018",
+        "preprint_fetch_019",
+        "preprint_fetch_020"
+      ]
+    },
+    {
+      "name": "MetadataBind",
+      "slug": "metadata_bind",
+      "band": "21..=40",
+      "module": "mis/packs/metadata_bind.mis",
+      "ids": [
+        "metadata_bind_021",
+        "metadata_bind_022",
+        "metadata_bind_023",
+        "metadata_bind_024",
+        "metadata_bind_025",
+        "metadata_bind_026",
+        "metadata_bind_027",
+        "metadata_bind_028",
+        "metadata_bind_029",
+        "metadata_bind_030",
+        "metadata_bind_031",
+        "metadata_bind_032",
+        "metadata_bind_033",
+        "metadata_bind_034",
+        "metadata_bind_035",
+        "metadata_bind_036",
+        "metadata_bind_037",
+        "metadata_bind_038",
+        "metadata_bind_039",
+        "metadata_bind_040"
+      ]
+    },
+    {
+      "name": "CiteSeal",
+      "slug": "cite_seal",
+      "band": "41..=60",
+      "module": "mis/packs/cite_seal.mis",
+      "ids": [
+        "cite_seal_041",
+        "cite_seal_042",
+        "cite_seal_043",
+        "cite_seal_044",
+        "cite_seal_045",
+        "cite_seal_046",
+        "cite_seal_047",
+        "cite_seal_048",
+        "cite_seal_049",
+        "cite_seal_050",
+        "cite_seal_051",
+        "cite_seal_052",
+        "cite_seal_053",
+        "cite_seal_054",
+        "cite_seal_055",
+        "cite_seal_056",
+        "cite_seal_057",
+        "cite_seal_058",
+        "cite_seal_059",
+        "cite_seal_060"
+      ]
+    },
+    {
+      "name": "ContextIndex",
+      "slug": "context_index",
+      "band": "61..=80",
+      "module": "mis/packs/context_index.mis",
+      "ids": [
+        "context_index_061",
+        "context_index_062",
+        "context_index_063",
+        "context_index_064",
+        "context_index_065",
+        "context_index_066",
+        "context_index_067",
+        "context_index_068",
+        "context_index_069",
+        "context_index_070",
+        "context_index_071",
+        "context_index_072",
+        "context_index_073",
+        "context_index_074",
+        "context_index_075",
+        "context_index_076",
+        "context_index_077",
+        "context_index_078",
+        "context_index_079",
+        "context_index_080"
+      ]
+    },
+    {
+      "name": "RefuseSpam",
+      "slug": "refuse_spam",
+      "band": "81..=100",
+      "module": "mis/packs/refuse_spam.mis",
+      "ids": [
+        "refuse_spam_081",
+        "refuse_spam_082",
+        "refuse_spam_083",
+        "refuse_spam_084",
+        "refuse_spam_085",
+        "refuse_spam_086",
+        "refuse_spam_087",
+        "refuse_spam_088",
+        "refuse_spam_089",
+        "refuse_spam_090",
+        "refuse_spam_091",
+        "refuse_spam_092",
+        "refuse_spam_093",
+        "refuse_spam_094",
+        "refuse_spam_095",
+        "refuse_spam_096",
+        "refuse_spam_097",
+        "refuse_spam_098",
+        "refuse_spam_099",
+        "refuse_spam_100"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "name": "LanguageRoot",
+      "path": "CLRTY_SUBSTRATE/boot/moniversive_language_root.json"
+    },
+    {
+      "name": "MisCodeIndex",
+      "path": "CLRTY_SUBSTRATE/boot/mis_code_index.json"
+    },
+    {
+      "name": "MisEcosystemRepos",
+      "path": "CLRTY_SUBSTRATE/boot/mis_ecosystem_repos_manifest.json"
+    },
+    {
+      "name": "StaticMlCatalog",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_static_ml_invariants.json"
+    },
+    {
+      "name": "MisNativeKernels",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_mis_native_kernels_776_875.json"
+    },
+    {
+      "name": "MisArchitecture",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_mis_architecture_primitives_876_975.json"
+    },
+    {
+      "name": "MisChainIntake",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_mis_chain_intake_976_1025.json"
+    },
+    {
+      "name": "GradientBand",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_gradient_invariants_201_300.json"
+    },
+    {
+      "name": "TickArchitecture",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_tick_architecture.json"
+    },
+    {
+      "name": "TickStakingGradient",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_tick_staking_gradient_propagation.json"
+    },
+    {
+      "name": "ProtocolStructures",
+      "path": "CLRTY_SUBSTRATE/boot/clrty1_protocol_structures_100.json"
+    },
+    {
+      "name": "MisKernelActiveOnly",
+      "path": "CLRTY_SUBSTRATE/boot/mis_kernel_active_only.json"
+    },
+    {
+      "name": "MisKernelSource",
+      "path": "moniversive/framework/mis_kernel.mis"
+    },
+    {
+      "name": "MisAllCodeIndex",
+      "path": "moniversive/framework/MisAllCodeIndex.mis"
+    },
+    {
+      "name": "MlKernelRepo",
+      "path": "https://github.com/clarity-fintech/moniversive_invariant_static_ML"
+    },
+    {
+      "name": "ClrtyMisKernelRepo",
+      "path": "https://github.com/clarity-fintech/CLRTY-MIS-Kernel"
+    },
+    {
+      "name": "MiscCompiler",
+      "path": "bin/misc"
+    }
+  ],
+  "clrty1": {
+    "network": "clrty-1",
+    "chain_id": 1202
+  },
+  "siblings": {
+    "static_ml": "https://github.com/clarity-fintech/moniversive_invariant_static_ML",
+    "mis_kernel": "https://github.com/clarity-fintech/CLRTY-MIS-Kernel"
+  }
+}
